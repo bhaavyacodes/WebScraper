@@ -68,6 +68,15 @@ Since every website has a unique HTML structure, the scraping logic may need to 
 
 ---
 
+## 🥏 Sample Output
+
+The repository includes sample output files generated during testing:
+
+- output.json
+- output.csv
+
+---
+
 ## ⚠️ Limitations
 
 * Works best with websites whose content is available directly in the HTML source code.
